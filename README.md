@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,546 · **Forks**: 548 · **Open issues**: 181 · **Contributors**: 53
+- **Stars**: 10,550 · **Forks**: 548 · **Open issues**: 181 · **Contributors**: 53
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 4 | 3 | 1 | 1 | 4 |
-| last60d | 2026-10-19 | 1 | 8 | 4 | 1 | 2 | 8 |
-| 90d | 2026-09-19 | 2 | 10 | 5 | 1 | 3 | 12 |
-| last180d | 2026-06-21 | 2 | 10 | 5 | 1 | 5 | 12 |
-| 360d | 2025-12-23 | 2 | 12 | 6 | 2 | 5 | 13 |
-| last720d | 2024-12-28 | 4 | 22 | 6 | 11 | 5 | 27 |
+| 30d | 2026-11-19 | 1 | 4 | 3 | 1 | 1 | 4 |
+| last60d | 2026-10-20 | 1 | 8 | 4 | 1 | 2 | 8 |
+| 90d | 2026-09-20 | 2 | 10 | 5 | 1 | 3 | 12 |
+| last180d | 2026-06-22 | 2 | 10 | 5 | 1 | 5 | 12 |
+| 360d | 2025-12-24 | 2 | 12 | 6 | 2 | 5 | 13 |
+| last720d | 2024-12-29 | 4 | 22 | 6 | 11 | 5 | 27 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for qrcp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:06:54Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:56:04Z._
