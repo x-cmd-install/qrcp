@@ -56,12 +56,12 @@ x install qrcp
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-27 | 1 | 8 | 4 | 1 | 2 | 8 |
-| 90d | 2026-09-27 | 2 | 10 | 5 | 1 | 3 | 12 |
-| last180d | 2026-06-29 | 2 | 10 | 5 | 1 | 5 | 12 |
-| 360d | 2025-12-31 | 2 | 12 | 6 | 2 | 5 | 13 |
-| last720d | 2025-01-05 | 4 | 22 | 6 | 11 | 5 | 26 |
+| 30d | 2026-11-27 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-28 | 1 | 8 | 4 | 1 | 2 | 8 |
+| 90d | 2026-09-28 | 2 | 10 | 5 | 1 | 3 | 8 |
+| last180d | 2026-06-30 | 2 | 10 | 5 | 1 | 5 | 12 |
+| 360d | 2026-01-01 | 2 | 12 | 6 | 2 | 5 | 13 |
+| last720d | 2025-01-06 | 4 | 22 | 6 | 11 | 5 | 26 |
 
 ## Release 资产
 
@@ -89,16 +89,6 @@ x install qrcp
 | [qrcp_0.12.0_windows_arm64.tar.gz](https://github.com/claudiodangelis/qrcp/releases/download/v0.12.0/qrcp_0.12.0_windows_arm64.tar.gz) | 4.2 MiB | `native/win/arm64` |
 | [qrcp_0.12.0_windows_arm64.zip](https://github.com/claudiodangelis/qrcp/releases/download/v0.12.0/qrcp_0.12.0_windows_arm64.zip) | 4.2 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/qrcp) 上共有 **22** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.12.0` | ✅ latest |
-| Nix unstable | `0.12.0` | ✅ latest |
-| Void | `0.11.6` | ⚠️ outdated |
-
 ## 改进这些数据
 
 qrcp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `qrcp` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +98,4 @@ qrcp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:43:51Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:37:31Z._

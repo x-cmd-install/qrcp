@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-27 | 1 | 8 | 4 | 1 | 2 | 8 |
-| 90d | 2026-09-27 | 2 | 10 | 5 | 1 | 3 | 12 |
-| last180d | 2026-06-29 | 2 | 10 | 5 | 1 | 5 | 12 |
-| 360d | 2025-12-31 | 2 | 12 | 6 | 2 | 5 | 13 |
-| last720d | 2025-01-05 | 4 | 22 | 6 | 11 | 5 | 26 |
+| 30d | 2026-11-27 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-28 | 1 | 8 | 4 | 1 | 2 | 8 |
+| 90d | 2026-09-28 | 2 | 10 | 5 | 1 | 3 | 8 |
+| last180d | 2026-06-30 | 2 | 10 | 5 | 1 | 5 | 12 |
+| 360d | 2026-01-01 | 2 | 12 | 6 | 2 | 5 | 13 |
+| last720d | 2025-01-06 | 4 | 22 | 6 | 11 | 5 | 26 |
 
 ## Release assets
 
@@ -89,16 +89,6 @@ Lowest-scoring checks:
 | [qrcp_0.12.0_windows_arm64.tar.gz](https://github.com/claudiodangelis/qrcp/releases/download/v0.12.0/qrcp_0.12.0_windows_arm64.tar.gz) | 4.2 MiB | `native/win/arm64` |
 | [qrcp_0.12.0_windows_arm64.zip](https://github.com/claudiodangelis/qrcp/releases/download/v0.12.0/qrcp_0.12.0_windows_arm64.zip) | 4.2 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/qrcp). **11** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.12.0` | ✅ latest |
-| Nix unstable | `0.12.0` | ✅ latest |
-| Void | `0.11.6` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for qrcp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `qrcp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +98,4 @@ Install metadata for qrcp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:43:50Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:37:30Z._
